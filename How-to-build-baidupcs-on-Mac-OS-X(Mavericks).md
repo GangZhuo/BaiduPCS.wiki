@@ -2,4 +2,4 @@
 
 2, append the "-largp" on target of 'bin/pcs' to makefile
 
-3, remove 'inline functions' to export functions to gcc on Mac
+3, remove 'inline functions' to export functions to ld.
