@@ -1,6 +1,8 @@
 目录
 -------
 
+[简介](https://github.com/GangZhuo/BaiduPCS/wiki/BaiduPCS-%E5%9F%BA%E6%9C%AC%E4%BD%BF%E7%94%A8#%E7%AE%80%E4%BB%8B)
+
 * [设置最大下载线程数](https://github.com/GangZhuo/BaiduPCS/wiki/BaiduPCS-%E5%9F%BA%E6%9C%AC%E4%BD%BF%E7%94%A8#%E8%AE%BE%E7%BD%AE%E6%9C%80%E5%A4%A7%E4%B8%8B%E8%BD%BD%E7%BA%BF%E7%A8%8B%E6%95%B0)
 
 * [登录到百度网盘](https://github.com/GangZhuo/BaiduPCS/wiki/BaiduPCS-%E5%9F%BA%E6%9C%AC%E4%BD%BF%E7%94%A8#%E7%99%BB%E5%BD%95%E5%88%B0%E7%99%BE%E5%BA%A6%E7%BD%91%E7%9B%98)
