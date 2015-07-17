@@ -77,7 +77,7 @@ BaiduPCS 是一个多线程下载或上传百度网盘的命令行工具。
 
     scp _user_@_server_ip_:/home/_user_/.pcs/captcha.gif /home/_user_
 
-如果远端服务器安装有 Web 服务的话，我们也可以设置验证码图片保存到 Web 目录下，然后通过浏览器来查看。（[查看如何设置验证码图片保存路径](https://github.com/GangZhuo/BaiduPCS/blob/master/README.md#设置上下文)）
+如果远端服务器安装有 Web 服务的话，我们也可以设置验证码图片保存到 Web 目录下，然后通过浏览器来查看。（[查看如何设置验证码图片的保存路径](https://github.com/GangZhuo/BaiduPCS/blob/master/README.md#设置上下文)）
 
 PS: 有的时候登录时并不需要输入验证码，程序将不会提示输入验证码。
 
@@ -105,3 +105,5 @@ PS: 有的时候登录时并不需要输入验证码，程序将不会提示输�
     pcs download "/Movies/星际穿越.mp4" "/home/_user_/星际穿越.mp4"
 
   程序将启动下载。
+
+  [查看 pcs download 命令详情](https://github.com/GangZhuo/BaiduPCS/blob/master/README.md#下载文件)
