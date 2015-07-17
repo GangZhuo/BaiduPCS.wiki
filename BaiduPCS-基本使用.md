@@ -3,11 +3,11 @@
 
 [简介](https://github.com/GangZhuo/BaiduPCS/wiki/BaiduPCS-%E5%9F%BA%E6%9C%AC%E4%BD%BF%E7%94%A8#%E7%AE%80%E4%BB%8B)
 
-* [首先设置最大下载线程数](https://github.com/GangZhuo/BaiduPCS/wiki/BaiduPCS-%E5%9F%BA%E6%9C%AC%E4%BD%BF%E7%94%A8#%E8%AE%BE%E7%BD%AE%E6%9C%80%E5%A4%A7%E4%B8%8B%E8%BD%BD%E7%BA%BF%E7%A8%8B%E6%95%B0)
+* [首先，设置最大下载线程数](https://github.com/GangZhuo/BaiduPCS/wiki/BaiduPCS-%E5%9F%BA%E6%9C%AC%E4%BD%BF%E7%94%A8#%E8%AE%BE%E7%BD%AE%E6%9C%80%E5%A4%A7%E4%B8%8B%E8%BD%BD%E7%BA%BF%E7%A8%8B%E6%95%B0)
 
-* [然后登录到百度网盘](https://github.com/GangZhuo/BaiduPCS/wiki/BaiduPCS-%E5%9F%BA%E6%9C%AC%E4%BD%BF%E7%94%A8#%E7%99%BB%E5%BD%95%E5%88%B0%E7%99%BE%E5%BA%A6%E7%BD%91%E7%9B%98)
+* [然后，登录到百度网盘](https://github.com/GangZhuo/BaiduPCS/wiki/BaiduPCS-%E5%9F%BA%E6%9C%AC%E4%BD%BF%E7%94%A8#%E7%99%BB%E5%BD%95%E5%88%B0%E7%99%BE%E5%BA%A6%E7%BD%91%E7%9B%98)
 
-* [最后下载文件](https://github.com/GangZhuo/BaiduPCS/wiki/BaiduPCS-%E5%9F%BA%E6%9C%AC%E4%BD%BF%E7%94%A8#%E4%B8%8B%E8%BD%BD%E6%96%87%E4%BB%B6)
+* [最后，下载文件](https://github.com/GangZhuo/BaiduPCS/wiki/BaiduPCS-%E5%9F%BA%E6%9C%AC%E4%BD%BF%E7%94%A8#%E4%B8%8B%E8%BD%BD%E6%96%87%E4%BB%B6)
 
 简介
 -------
@@ -17,7 +17,7 @@ BaiduPCS 是一个多线程下载或上传百度网盘的命令行工具。
 （[查看如何安装](https://github.com/GangZhuo/BaiduPCS/blob/master/README.md#编译-debian)）
 
 
-首先设置最大下载线程数
+首先，设置最大下载线程数
 -------
 
 在下载或上传前，我们先设置下载或上传的线程数量。
@@ -51,7 +51,7 @@ BaiduPCS 是一个多线程下载或上传百度网盘的命令行工具。
 其中，max_thread 对应的就是最大线程数量，此时其值为 3 。（[查看上下文文件详细说明](https://github.com/GangZhuo/BaiduPCS/blob/master/README.md#显示当前上下文)）
 
 
-然后登录到百度网盘
+然后，登录到百度网盘
 -------
 
 首页我们需要登录到网盘。
@@ -89,7 +89,7 @@ PS: 有的时候登录时并不需要输入验证码，程序将不会提示输�
 
 
 
-最后下载文件
+最后，下载文件
 -------
 
 * 首先我们先看一下百度网盘的 /movies 目录下有哪些文件。执行如下命令来列出目录。
