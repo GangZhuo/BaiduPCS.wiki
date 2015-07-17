@@ -2,6 +2,10 @@ BaiduPCS 是一个多线程下载或上传百度网盘的命令行工具。
 安装后将在 /usr/local/bin 目录下添加一个 pcs 可执行文件。
 （[查看如何安装](https://github.com/GangZhuo/BaiduPCS/blob/master/README.md#编译-debian)）
 
+
+设置最大下载线程数
+-------
+
 在下载或上传前，我们先设置下载或上传的线程数量。
 打开命令行，执行如下命名设置最多允许3个线程同时下载：（[查看其它设置选项](https://github.com/GangZhuo/BaiduPCS/blob/master/README.md#设置上下文)）
 
@@ -68,3 +72,35 @@ PS: 有的时候登录时并不需要输入验证码，程序将不会提示输�
     Login Success. UID: _uid_
 
 [查看 pcs login 命令详情](https://github.com/GangZhuo/BaiduPCS/blob/master/README.md#登录网盘)
+
+
+
+下载文件
+-------
+
+* 首先我们先看一下百度网盘的 /movies 目录下有哪些文件。执行如下命令来列出目录。
+
+    pcs list /movies
+
+  程序将在屏幕上打印出目录列表。如下：
+
+    PAGE#1
+    D        Size Modify Date Time    File Name
+    ------------------------------------------------------------------------------
+    -  2438477173 2015-07-15 12:24:44 /Movies/澳门风云2-高清中英双字.mp41
+    - 10922505034 2015-06-22 15:16:47 /Movies/Saat Po Long 2005 BluRay 1080p DTS-HD MA 7.1 x264-HDS.mkv
+    -  2689857536 2015-06-06 16:49:51 /Movies/狼图腾-高清中英双字.zip
+    -  1182770065 2015-05-31 11:23:15 /Movies/速度and激情7.rmvb1
+    -  3317773649 2015-05-31 11:47:19 /Movies/星际穿越.mp4
+    -  1941792747 2015-05-30 17:41:39 /Movies/战.狼.L.Wolf.Warriors.2015.HD720P.X264.AAC.Mandarin.CHS-ENG.Mp4Ba.mp41
+    ------------------------------------------------------------------------------
+    Total: 20.95GB, File Count: 6, Directory Count: 0
+
+* 我们下载“星际穿越.mp4”
+
+  执行如下命令来下载“星际穿越.mp4”到用户目录。
+
+    pcs download "/Movies/星际穿越.mp4" "/home/_user_/星际穿越.mp4"
+
+  程序将启动下载。
+
