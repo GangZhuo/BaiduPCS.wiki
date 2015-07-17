@@ -1,3 +1,15 @@
+目录
+-------
+
+* [设置最大下载线程数](https://github.com/GangZhuo/BaiduPCS/wiki/BaiduPCS-%E5%9F%BA%E6%9C%AC%E4%BD%BF%E7%94%A8#%E8%AE%BE%E7%BD%AE%E6%9C%80%E5%A4%A7%E4%B8%8B%E8%BD%BD%E7%BA%BF%E7%A8%8B%E6%95%B0)
+
+* [登录到百度网盘](https://github.com/GangZhuo/BaiduPCS/wiki/BaiduPCS-%E5%9F%BA%E6%9C%AC%E4%BD%BF%E7%94%A8#%E7%99%BB%E5%BD%95%E5%88%B0%E7%99%BE%E5%BA%A6%E7%BD%91%E7%9B%98)
+
+* [下载文件](https://github.com/GangZhuo/BaiduPCS/wiki/BaiduPCS-%E5%9F%BA%E6%9C%AC%E4%BD%BF%E7%94%A8#%E4%B8%8B%E8%BD%BD%E6%96%87%E4%BB%B6)
+
+简介
+-------
+
 BaiduPCS 是一个多线程下载或上传百度网盘的命令行工具。
 安装后将在 /usr/local/bin 目录下添加一个 pcs 可执行文件。
 （[查看如何安装](https://github.com/GangZhuo/BaiduPCS/blob/master/README.md#编译-debian)）
@@ -103,4 +115,3 @@ PS: 有的时候登录时并不需要输入验证码，程序将不会提示输�
     pcs download "/Movies/星际穿越.mp4" "/home/_user_/星际穿越.mp4"
 
   程序将启动下载。
-
